@@ -1,4 +1,14 @@
-# softreset Technician Console
+<img src="docs/readme/cover.svg" width="100%" alt="app — project illustration">
+
+<p align="center"><a href="../../releases/latest"><b>Download releases</b></a> · <a href="docs/FEATURES.md">Features</a> · <a href="docs/LIMITATIONS.md">Limitations</a> · <a href="https://github.com/fuckcatto/softreset">Web workspace ↗</a></p>
+
+**Windows 10/11 · Portable · Offline.** Inspect a PC, review suggested changes, and record what was done. This is the native console, not the browser workspace.
+
+<details><summary>Before running the console</summary>
+
+Review the release and known limitations. Use the documented demo mode to explore the interface without touching a real PC. Only run software from a source you trust; this project is not code-signed. Do not make administrative changes on a device you do not own or manage.
+
+</details>
 
 A portable Windows 10/11 tool for fixing PCs. Run one `.exe` — no install, no account, no internet needed.
 
